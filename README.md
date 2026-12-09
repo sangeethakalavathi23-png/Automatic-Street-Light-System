@@ -44,3 +44,6 @@ Tools and Technologies
 Conclusion
 
 This project demonstrates the practical application of an LDR sensor and ESP32 microcontroller for automatic lighting control. It helped develop an understanding of sensor interfacing, GPIO control, and embedded system simulation.
+
+project link
+https://wokwi.com/projects/482914091947644929
